@@ -1,0 +1,65 @@
+{
+  "name": "Psylen - Mental Wellness Companion",
+  "short_name": "Psylen",
+  "description": "Your companion for mental wellness and mindful living. Interactive activities for peace and reflection.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F3E9",
+  "theme_color": "#9CAF88",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["health", "lifestyle", "wellness"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cdefs%3E%3ClinearGradient id='grad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%239CAF88;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23A8B5A0;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='128' cy='128' r='120' fill='url(%23grad1)' stroke='white' stroke-width='8'/%3E%3Cpath d='M 80 120 Q 90 80 128 90 Q 166 80 176 120 Q 170 140 128 135 Q 86 140 80 120 Z' fill='none' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M 100 130 Q 110 110 128 115 Q 146 110 156 130' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M 115 145 Q 120 135 128 140 Q 136 135 141 145' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='grad2' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%239CAF88;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23A8B5A0;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='256' cy='256' r='240' fill='url(%23grad2)' stroke='white' stroke-width='16'/%3E%3Cpath d='M 160 240 Q 180 160 256 180 Q 332 160 352 240 Q 340 280 256 270 Q 172 280 160 240 Z' fill='none' stroke='white' stroke-width='12' stroke-linecap='round'/%3E%3Cpath d='M 200 260 Q 220 220 256 230 Q 292 220 312 260' fill='none' stroke='white' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M 230 290 Q 240 270 256 280 Q 272 270 282 290' fill='none' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Breathing Exercise",
+      "short_name": "Breathe",
+      "description": "Start a guided breathing session",
+      "url": "/breathing",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%239CAF88'%3E%3Cpath d='M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z'/%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Journal",
+      "short_name": "Write",
+      "description": "Open mindful journal",
+      "url": "/journal",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23C8B5DB'%3E%3Cpath d='M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z'/%3E%3C/svg%3E",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 568'%3E%3Crect width='320' height='568' fill='%23F7F3E9'/%3E%3Ctext x='160' y='284' text-anchor='middle' font-family='Arial' font-size='20' fill='%234A4A4A'%3EPsylen Mobile View%3C/text%3E%3C/svg%3E",
+      "sizes": "320x568",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
