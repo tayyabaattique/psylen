@@ -70,7 +70,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-200 mt-8 pt-6 text-center">
           <p className="text-sm text-charcoal/60">
-            Made with 💚 for mental wellness • © 2024 Psylen
+            Made with 💚 for mental wellness • © 2025 Psylen
           </p>
         </div>
       </div>
