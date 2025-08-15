@@ -89,8 +89,11 @@ export class MemStorage implements IStorage {
     const id = randomUUID();
     const now = new Date();
     const entry: JournalEntry = {
-      ...insertEntry,
       id,
+      content: insertEntry.content,
+      userId: insertEntry.userId || null,
+      mood: insertEntry.mood || null,
+      isPrivate: insertEntry.isPrivate || null,
       createdAt: now,
       updatedAt: now
     };
@@ -107,8 +110,10 @@ export class MemStorage implements IStorage {
   async createActivitySession(insertSession: InsertActivitySession): Promise<ActivitySession> {
     const id = randomUUID();
     const session: ActivitySession = {
-      ...insertSession,
       id,
+      userId: insertSession.userId || null,
+      activityType: insertSession.activityType,
+      sessionData: insertSession.sessionData || null,
       completedAt: new Date()
     };
     this.activitySessions.set(id, session);
@@ -124,8 +129,10 @@ export class MemStorage implements IStorage {
   async createDrawing(insertDrawing: InsertDrawing): Promise<Drawing> {
     const id = randomUUID();
     const drawing: Drawing = {
-      ...insertDrawing,
       id,
+      userId: insertDrawing.userId || null,
+      title: insertDrawing.title || null,
+      imageData: insertDrawing.imageData,
       createdAt: new Date()
     };
     this.drawings.set(id, drawing);

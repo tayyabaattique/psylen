@@ -152,7 +152,7 @@ export default function Journal() {
                 <Checkbox
                   id="private"
                   checked={isPrivate}
-                  onCheckedChange={setIsPrivate}
+                  onCheckedChange={(checked) => setIsPrivate(checked === true)}
                   data-testid="checkbox-private"
                 />
                 <label htmlFor="private" className="text-sm text-charcoal/70">

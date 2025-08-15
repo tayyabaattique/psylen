@@ -5,6 +5,7 @@ Psylen is a mental wellness companion web application designed to provide intera
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
+Purpose: Portfolio project (first-time developer building for showcase).
 
 # System Architecture
 
